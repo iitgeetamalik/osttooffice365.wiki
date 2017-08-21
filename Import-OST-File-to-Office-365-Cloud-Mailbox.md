@@ -8,5 +8,5 @@ People found very difficult to transfer their outlook OST file mails to office o
 
 Migrator 365 is a perfect software to export PST to Office 365. User can export their outlook pst file including, i.e. emails, address book, briefcase, task, calendar, etc. to office 365. The OST to Office 365 migration utility is algorithm in a way that it retains the data integrity after migration of .ost file. It keeps the formatting, Meta properties, folder hierarchy, etc. in as it is form. No modifications done with original data styling after OST Migration to Office 365.
 
-For more details download and use free trial edition of OST to Office 365 import tool from: [http://www.mailsdaddy.com/pst-to-office-365-migration-tool/](http://www.mailsdaddy.com/pst-to-office-365-migration-tool/)
+For more details download and use free trial edition of OST to Office 365 import tool from: [http://www.mailsdaddy.com/ost-to-office-365-migration-tool/](http://www.mailsdaddy.com/ost-to-office-365-migration-tool/)
 
